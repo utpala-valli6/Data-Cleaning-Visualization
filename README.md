@@ -1,2 +1,3 @@
-# Data-Cleaning-Visualization
-Python project for data cleaning and visualization
+# Data Cleaning & Visualization
+
+Simple beginner project.
